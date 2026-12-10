@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Hebrew AI Translator"
+  },
+  "extDescription": {
+    "message": "Translate Hebrew web pages into English or Russian with AI (Claude, ChatGPT, Gemini). Instant toggle back to the original."
+  },
+  "cmdToggle": {
+    "message": "Toggle original / translation"
+  },
+  "statusNoKey": {
+    "message": "⚠️ Add an API key in Settings"
+  },
+  "statusUnavailable": {
+    "message": "This page is not available to extensions"
+  },
+  "statusOriginal": {
+    "message": "Showing original"
+  },
+  "statusProgress": {
+    "message": "Translating: $1/$2"
+  },
+  "statusHebrewFound": {
+    "message": "Hebrew text detected"
+  },
+  "statusNoHebrew": {
+    "message": "No Hebrew found on this page"
+  },
+  "btnTranslate": {
+    "message": "Translate page"
+  },
+  "btnToggle": {
+    "message": "Original / Translation"
+  },
+  "labelTargetLang": {
+    "message": "Translate into"
+  },
+  "langRu": {
+    "message": "Russian"
+  },
+  "langEn": {
+    "message": "English"
+  },
+  "labelThisSite": {
+    "message": "This site"
+  },
+  "ruleDefault": {
+    "message": "Use global setting"
+  },
+  "ruleAlways": {
+    "message": "Always translate"
+  },
+  "ruleNever": {
+    "message": "Never translate"
+  },
+  "labelProvider": {
+    "message": "Provider:"
+  },
+  "linkSettings": {
+    "message": "Settings"
+  },
+  "optionsTitle": {
+    "message": "Hebrew AI Translator — Settings"
+  },
+  "labelAiProvider": {
+    "message": "AI provider"
+  },
+  "labelApiKey": {
+    "message": "API key"
+  },
+  "labelModel": {
+    "message": "Model"
+  },
+  "claudeKeyHint": {
+    "message": "Create a key in the <a href=\"https://platform.claude.com/settings/keys\" target=\"_blank\">Claude Console</a>. A Claude Pro/Max subscription does not include API access — the Console has its own billing."
+  },
+  "openaiKeyHint": {
+    "message": "Create a key at <a href=\"https://platform.openai.com/api-keys\" target=\"_blank\">platform.openai.com</a>. A ChatGPT Plus subscription does not include API access."
+  },
+  "geminiKeyHint": {
+    "message": "Free key: <a href=\"https://aistudio.google.com/apikey\" target=\"_blank\">Google AI Studio</a>."
+  },
+  "modelOpus": {
+    "message": "Claude Opus 5.5 — best quality"
+  },
+  "modelSonnet": {
+    "message": "Claude Sonnet 5.5 — balanced"
+  },
+  "modelHaiku": {
+    "message": "Claude Haiku 5.5 — fastest and cheapest"
+  },
+  "btnTest": {
+    "message": "Test key"
+  },
+  "btnClearCache": {
+    "message": "Clear translation cache"
+  },
+  "privacyNote": {
+    "message": "Keys are stored only in this browser. Page text is sent directly to the selected provider."
+  },
+  "msgSaved": {
+    "message": "Saved"
+  },
+  "msgTesting": {
+    "message": "Testing…"
+  },
+  "msgWorks": {
+    "message": "✓ Works: “$1” → “$2”"
+  },
+  "msgCacheCleared": {
+    "message": "Cache cleared"
+  },
+  "badgeOriginal": {
+    "message": "Original — show translation"
+  },
+  "badgeProgress": {
+    "message": "⏳ Translating… $1/$2"
+  },
+  "badgeDone": {
+    "message": "✓ Translated — show original"
+  },
+  "badgeTitle": {
+    "message": "Click to toggle original/translation (Ctrl+Shift+T)"
+  },
+  "errNoKey": {
+    "message": "No $1 API key set (see extension settings)."
+  },
+  "errRefusal": {
+    "message": "$1 declined to translate this fragment."
+  },
+  "errBadResponse": {
+    "message": "The AI returned an unexpected response."
+  },
+  "errCount": {
+    "message": "The AI returned the wrong number of fragments."
+  },
+  "errGeneric": {
+    "message": "error"
+  },
+  "labelMode": {
+    "message": "On Hebrew websites"
+  },
+  "modeManual": {
+    "message": "Translate only when I click"
+  },
+  "modeAsk": {
+    "message": "Offer to translate"
+  },
+  "modeAuto": {
+    "message": "Translate automatically"
+  },
+  "modeHint": {
+    "message": "Safari decides which websites the extension may access. If nothing happens on a site, allow it in Safari → Settings → Extensions → Hebrew AI Translator."
+  },
+  "permDenied": {
+    "message": "Access to sites was not granted — staying in “only when I click” mode."
+  },
+  "promptText": {
+    "message": "This page looks like it's in Hebrew. Translate it?"
+  },
+  "promptTranslate": {
+    "message": "Translate"
+  },
+  "promptAlways": {
+    "message": "Always on this site"
+  },
+  "promptNever": {
+    "message": "Never on this site"
+  }
+}

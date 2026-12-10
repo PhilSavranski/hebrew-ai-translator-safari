@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <h1 data-i18n="extName"></h1>
+  <p id="status" class="muted">…</p>
+  <button id="translate" class="primary" data-i18n="btnTranslate"></button>
+  <button id="toggle" data-i18n="btnToggle"></button>
+  <label><span data-i18n="labelTargetLang"></span>
+    <select id="targetLang"><option value="ru" data-i18n="langRu"></option><option value="en" data-i18n="langEn"></option></select>
+  </label>
+  <label><span data-i18n="labelMode"></span>
+    <select id="mode">
+      <option value="manual" data-i18n="modeManual"></option>
+      <option value="ask" data-i18n="modeAsk"></option>
+      <option value="auto" data-i18n="modeAuto"></option>
+    </select>
+  </label>
+  <p class="muted small" id="modeHint" data-i18n="modeHint"></p>
+  <label id="siteRow"><span data-i18n="labelThisSite"></span>
+    <select id="siteRule">
+      <option value="" data-i18n="ruleDefault"></option>
+      <option value="always" data-i18n="ruleAlways"></option>
+      <option value="never" data-i18n="ruleNever"></option>
+    </select>
+  </label>
+  <p class="muted small"><span data-i18n="labelProvider"></span> <b id="provider"></b> · <a href="#" id="openOptions" data-i18n="linkSettings"></a></p>
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

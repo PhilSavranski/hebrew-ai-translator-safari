@@ -1,0 +1,170 @@
+{
+  "extName": {
+    "message": "Hebrew AI Translator"
+  },
+  "extDescription": {
+    "message": "Перевод страниц с иврита на русский или английский с помощью ИИ (Claude, ChatGPT, Gemini). Мгновенный возврат к оригиналу."
+  },
+  "cmdToggle": {
+    "message": "Переключить оригинал / перевод"
+  },
+  "statusNoKey": {
+    "message": "⚠️ Укажите API-ключ в настройках"
+  },
+  "statusUnavailable": {
+    "message": "Страница недоступна для расширения"
+  },
+  "statusOriginal": {
+    "message": "Показан оригинал"
+  },
+  "statusProgress": {
+    "message": "Перевод: $1/$2"
+  },
+  "statusHebrewFound": {
+    "message": "Найден текст на иврите"
+  },
+  "statusNoHebrew": {
+    "message": "Иврит на странице не найден"
+  },
+  "btnTranslate": {
+    "message": "Перевести страницу"
+  },
+  "btnToggle": {
+    "message": "Оригинал / Перевод"
+  },
+  "labelTargetLang": {
+    "message": "Язык перевода"
+  },
+  "langRu": {
+    "message": "Русский"
+  },
+  "langEn": {
+    "message": "English"
+  },
+  "labelThisSite": {
+    "message": "Этот сайт"
+  },
+  "ruleDefault": {
+    "message": "По общей настройке"
+  },
+  "ruleAlways": {
+    "message": "Всегда переводить"
+  },
+  "ruleNever": {
+    "message": "Никогда не переводить"
+  },
+  "labelProvider": {
+    "message": "Провайдер:"
+  },
+  "linkSettings": {
+    "message": "Настройки"
+  },
+  "optionsTitle": {
+    "message": "Hebrew AI Translator — настройки"
+  },
+  "labelAiProvider": {
+    "message": "ИИ-провайдер"
+  },
+  "labelApiKey": {
+    "message": "API-ключ"
+  },
+  "labelModel": {
+    "message": "Модель"
+  },
+  "claudeKeyHint": {
+    "message": "Ключ создаётся в <a href=\"https://platform.claude.com/settings/keys\" target=\"_blank\">Claude Console</a>. Подписка Claude Pro/Max не даёт API-доступа — нужен отдельный баланс в Console."
+  },
+  "openaiKeyHint": {
+    "message": "Ключ создаётся на <a href=\"https://platform.openai.com/api-keys\" target=\"_blank\">platform.openai.com</a>. Подписка ChatGPT Plus не даёт API-доступа — нужен отдельный баланс."
+  },
+  "geminiKeyHint": {
+    "message": "Бесплатный ключ: <a href=\"https://aistudio.google.com/apikey\" target=\"_blank\">Google AI Studio</a>."
+  },
+  "modelOpus": {
+    "message": "Claude Opus 5.5 — лучшее качество"
+  },
+  "modelSonnet": {
+    "message": "Claude Sonnet 5.5 — баланс"
+  },
+  "modelHaiku": {
+    "message": "Claude Haiku 5.5 — быстрее и дешевле всего"
+  },
+  "btnTest": {
+    "message": "Проверить ключ"
+  },
+  "btnClearCache": {
+    "message": "Очистить кэш переводов"
+  },
+  "privacyNote": {
+    "message": "Ключи хранятся только локально в браузере. Текст страниц отправляется напрямую выбранному провайдеру."
+  },
+  "msgSaved": {
+    "message": "Сохранено"
+  },
+  "msgTesting": {
+    "message": "Проверяю…"
+  },
+  "msgWorks": {
+    "message": "✓ Работает: «$1» → «$2»"
+  },
+  "msgCacheCleared": {
+    "message": "Кэш очищен"
+  },
+  "badgeOriginal": {
+    "message": "Оригинал — показать перевод"
+  },
+  "badgeProgress": {
+    "message": "⏳ Перевод… $1/$2"
+  },
+  "badgeDone": {
+    "message": "✓ Переведено — показать оригинал"
+  },
+  "badgeTitle": {
+    "message": "Клик — переключить оригинал/перевод (Ctrl+Shift+T)"
+  },
+  "errNoKey": {
+    "message": "Не указан API-ключ $1 (настройки расширения)."
+  },
+  "errRefusal": {
+    "message": "$1 отказался переводить этот фрагмент."
+  },
+  "errBadResponse": {
+    "message": "ИИ вернул неожиданный ответ."
+  },
+  "errCount": {
+    "message": "ИИ вернул неверное число фрагментов."
+  },
+  "errGeneric": {
+    "message": "ошибка"
+  },
+  "labelMode": {
+    "message": "На сайтах на иврите"
+  },
+  "modeManual": {
+    "message": "Переводить только по кнопке"
+  },
+  "modeAsk": {
+    "message": "Предлагать перевод"
+  },
+  "modeAuto": {
+    "message": "Переводить автоматически"
+  },
+  "modeHint": {
+    "message": "Доступ расширения к сайтам задаётся в Safari. Если на сайте ничего не происходит, разрешите его в Safari → Настройки → Расширения → Hebrew AI Translator."
+  },
+  "permDenied": {
+    "message": "Доступ к сайтам не выдан — остаётся режим «по кнопке»."
+  },
+  "promptText": {
+    "message": "Похоже, эта страница на иврите. Перевести её?"
+  },
+  "promptTranslate": {
+    "message": "Перевести"
+  },
+  "promptAlways": {
+    "message": "Всегда для этого сайта"
+  },
+  "promptNever": {
+    "message": "Никогда для этого сайта"
+  }
+}
