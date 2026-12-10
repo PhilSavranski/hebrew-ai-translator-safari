@@ -1,0 +1,46 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "⚠️ Never paste your API key here. / Не вставляйте сюда свой API-ключ."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Page URL (if public)
+  - type: input
+    id: browser
+    attributes:
+      label: macOS and Safari versions
+      placeholder: macOS 27.2, Safari 27.2
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: AI provider
+      options: [Claude, ChatGPT, Gemini]
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: [Translate only when I click, Offer to translate, Translate automatically]
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: Text shown on the page badge or in the settings, if any.
